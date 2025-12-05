@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fullstack Data Analysis Course 2026 | Centra Council</title>
+    <meta name="description" content="Master Data Analysis in 2026 with Centra Council. Comprehensive fullstack course covering Excel, SQL, Python, Power BI, Machine Learning, and more.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="noise-overlay"></div>
+    <canvas id="data-pipeline"></canvas>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">CENTRA <span class="text-red">COUNCIL</span></a>
+            <div class="nav-links">
+                <a href="#hero">Home</a>
+                <a href="#curriculum">Curriculum</a>
+                <a href="#benefits">Why Us</a>
+                <a href="#contact" class="btn-nav">Enroll Now</a>
+            </div>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <header id="hero" class="hero-section">
+        <div class="container hero-content">
+            <h1 class="animate-up">Master <span class="text-gradient">Data Analysis</span> <br>in 2026</h1>
+            <p class="animate-up delay-1">Join the elite Fullstack Data Analysis Course. From Excel basics to Machine Learning & Career Readiness.</p>
+            <div class="hero-btns animate-up delay-2">
+                <a href="https://wa.me/2349026673982" target="_blank" class="btn btn-primary"><i class="fab fa-whatsapp"></i> Chat on WhatsApp</a>
+                <a href="#curriculum" class="btn btn-secondary">View Curriculum</a>
+            </div>
+        </div>
+        <div class="hero-bg-elements">
+            <div class="orb orb-1"></div>
+            <div class="orb orb-2"></div>
+        </div>
+    </header>
+
+    <section id="curriculum" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Course <span class="text-red">Curriculum</span></h2>
+                <p>A comprehensive 19-module journey to data mastery</p>
+            </div>
+            
+            <div class="topics-grid">
+                <div class="topic-card" data-title="Course Overview & Learning Path" data-details="<ul><li>Introduction to Data Analytics</li><li>Career paths and opportunities</li><li>Setting up your environment</li><li>Course roadmap walkthrough</li></ul>">
+                    <div class="card-number">01</div>
+                    <h3>Course Overview & Learning Path</h3>
+                </div>
+                <div class="topic-card" data-title="Excel Basics for Data Analysis" data-details="<ul><li>Interface & Navigation</li><li>Data Entry & Formatting</li><li>Essential Formulas (VLOOKUP, IF, INDEX-MATCH)</li><li>Pivot Tables & Charts</li></ul>">
+                    <div class="card-number">02</div>
+                    <h3>Excel Basics for Data Analysis</h3>
+                </div>
+                <div class="topic-card" data-title="SQL for Querying Data" data-details="<ul><li>Relational Database Concepts</li><li>SELECT, FROM, WHERE clauses</li><li>Joins (Inner, Left, Right, Full)</li><li>Aggregations & Grouping</li></ul>">
+                    <div class="card-number">03</div>
+                    <h3>SQL for Querying Data</h3>
+                </div>
+                <div class="topic-card" data-title="Power BI for Data Visualization" data-details="<ul><li>Connecting to Data Sources</li><li>Data Transformation in Power Query</li><li>DAX Basics</li><li>Building Interactive Dashboards</li></ul>">
+                    <div class="card-number">04</div>
+                    <h3>Power BI for Data Visualization</h3>
+                </div>
+                <div class="topic-card" data-title="Python for Data Analysis" data-details="<ul><li>Python Syntax & Variables</li><li>Control Flow (If/Else, Loops)</li><li>Functions & Modules</li><li>Data Structures (Lists, Dictionaries)</li></ul>">
+                    <div class="card-number">05</div>
+                    <h3>Python for Data Analysis</h3>
+                </div>
+                <div class="topic-card" data-title="Pandas - Data Manipulation" data-details="<ul><li>Series & DataFrames</li><li>Filtering & Sorting Data</li><li>Handling Missing Values</li><li>Merging & Concatenating Datasets</li></ul>">
+                    <div class="card-number">06</div>
+                    <h3>Pandas - Data Manipulation</h3>
+                </div>
+                <div class="topic-card" data-title="NumPy - Numerical Computing" data-details="<ul><li>Arrays & Matrices</li><li>Vectorized Operations</li><li>Statistical Functions</li><li>Broadcasting</li></ul>">
+                    <div class="card-number">07</div>
+                    <h3>NumPy - Numerical Computing</h3>
+                </div>
+                <div class="topic-card" data-title="Matplotlib & Seaborn" data-details="<ul><li>Line, Bar, Scatter Plots</li><li>Customizing Visuals</li><li>Heatmaps & Pair Plots</li><li>Storytelling with Data</li></ul>">
+                    <div class="card-number">08</div>
+                    <h3>Matplotlib & Seaborn - Visualization</h3>
+                </div>
+                <div class="topic-card" data-title="Intro to Machine Learning" data-details="<ul><li>Supervised vs Unsupervised Learning</li><li>Regression vs Classification</li><li>Model Evaluation Metrics</li><li>Scikit-Learn Basics</li></ul>">
+                    <div class="card-number">09</div>
+                    <h3>Introduction to Machine Learning</h3>
+                </div>
+                <div class="topic-card" data-title="Introduction to Statistics" data-details="<ul><li>Types of Data</li><li>Measures of Central Tendency</li><li>Measures of Dispersion</li><li>Correlation vs Causation</li></ul>">
+                    <div class="card-number">10</div>
+                    <h3>Introduction to Statistics</h3>
+                </div>
+                <div class="topic-card" data-title="Descriptive Statistics" data-details="<ul><li>Histograms & Box Plots</li><li>Skewness & Kurtosis</li><li>Z-Scores & Outliers</li><li>Data Distribution Analysis</li></ul>">
+                    <div class="card-number">11</div>
+                    <h3>Descriptive Statistics</h3>
+                </div>
+                <div class="topic-card" data-title="Probability & Distribution" data-details="<ul><li>Probability Rules</li><li>Normal Distribution</li><li>Binomial Distribution</li><li>Central Limit Theorem</li></ul>">
+                    <div class="card-number">12</div>
+                    <h3>Probability & Distribution</h3>
+                </div>
+                <div class="topic-card" data-title="Inferential Statistics" data-details="<ul><li>Hypothesis Testing Steps</li><li>T-Tests & ANOVA</li><li>P-Values & Confidence Intervals</li><li>A/B Testing Concepts</li></ul>">
+                    <div class="card-number">13</div>
+                    <h3>Inferential Statistics & Hypothesis Testing</h3>
+                </div>
+                <div class="topic-card" data-title="Data Cleaning & Wrangling" data-details="<ul><li>Handling Duplicates</li><li>String Manipulation</li><li>Date & Time Handling</li><li>Data Normalization</li></ul>">
+                    <div class="card-number">14</div>
+                    <h3>Data Cleaning & Wrangling</h3>
+                </div>
+                <div class="topic-card" data-title="Exploratory Data Analysis" data-details="<ul><li>Univariate Analysis</li><li>Bivariate & Multivariate Analysis</li><li>Feature Relationships</li><li>Insight Generation</li></ul>">
+                    <div class="card-number">15</div>
+                    <h3>Exploratory Data Analysis (EDA)</h3>
+                </div>
+                <div class="topic-card" data-title="Feature Engineering" data-details="<ul><li>Encoding Categorical Variables</li><li>Feature Scaling</li><li>Feature Selection</li><li>Creating New Features</li></ul>">
+                    <div class="card-number">16</div>
+                    <h3>Feature Engineering With Python</h3>
+                </div>
+                <div class="topic-card" data-title="Using GitHub" data-details="<ul><li>Git Basics (Add, Commit, Push)</li><li>Branching & Merging</li><li>Collaborating on Projects</li><li>Building a Portfolio Profile</li></ul>">
+                    <div class="card-number">17</div>
+                    <h3>Using GitHub for Projects</h3>
+                </div>
+                <div class="topic-card" data-title="Capstone Project" data-details="<ul><li>End-to-End Data Project</li><li>Problem Statement Definition</li><li>Analysis & Visualization</li><li>Final Presentation</li></ul>">
+                    <div class="card-number">18</div>
+                    <h3>Capstone Data Analysis Project</h3>
+                </div>
+                <div class="topic-card highlight-card" data-title="Career & Job Readiness" data-details="<ul><li>Resume & LinkedIn Optimization</li><li>Technical Interview Prep</li><li>Mock Interviews</li><li>Job Search Strategies</li></ul>">
+                    <div class="card-number">19</div>
+                    <h3>Career & Job Readiness</h3>
+                    <p>Build portfolio, resume optimization & interview prep.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Course Details Modal -->
+    <div id="course-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <h2 id="modal-title">Course Title</h2>
+                <div id="modal-details"></div>
+                <a href="#contact" class="btn btn-primary modal-btn">Enroll in this Module</a>
+            </div>
+        </div>
+    </div>
+
+    <section id="benefits" class="section bg-darker">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose <span class="text-gold">Centra Council</span>?</h2>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <i class="fas fa-laptop-code"></i>
+                    <h3>Practical Learning</h3>
+                    <p>Hands-on projects and real-world datasets.</p>
+                </div>
+                <div class="benefit-item">
+                    <i class="fas fa-chalkboard-teacher"></i>
+                    <h3>Expert Mentorship</h3>
+                    <p>Guided by industry professionals.</p>
+                </div>
+                <div class="benefit-item">
+                    <i class="fas fa-briefcase"></i>
+                    <h3>Career Support</h3>
+                    <p>We help you land your first data role.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="contact-box">
+                <h2>Ready to Start Your Journey?</h2>
+                <p>Contact us today to secure your spot in the 2026 cohort.</p>
+                
+                <div class="contact-details">
+                    <a href="https://wa.me/2349026673982" target="_blank" class="contact-link">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>+234 902 667 3982</span>
+                    </a>
+                    <a href="mailto:centracouncil@gmail.com" class="contact-link">
+                        <i class="fas fa-envelope"></i>
+                        <span>centracouncil@gmail.com</span>
+                    </a>
+                    <a href="https://x.com/AssistantCentra" target="_blank" class="contact-link">
+                        <i class="fab fa-twitter"></i>
+                        <span>@AssistantCentra</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Centra Council. All rights reserved.</p>
+            <div class="social-links">
+                <a href="https://x.com/AssistantCentra"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
